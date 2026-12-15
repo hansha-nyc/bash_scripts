@@ -1,3 +1,6 @@
+# bash script
+# Antman - Earth - Milky Way
+
 #! /bin/bash
 
 #What this script will install
@@ -5,7 +8,7 @@
 # 2. Open firewall port 22
 # 3. Install Python
 
-# Any issue with permissions with the script
+# Any issues with permissions with the script
 # use the chmod  u+x filename to change the permissions
 # command to run sudo ./filename
 
